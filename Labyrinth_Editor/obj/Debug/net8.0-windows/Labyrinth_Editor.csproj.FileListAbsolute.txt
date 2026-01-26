@@ -35,3 +35,4 @@ C:\Users\zopa negra24\source\repos\Labyrinth_Editor\Labyrinth_Editor\bin\Debug\n
 C:\Users\zopa negra24\source\repos\Labyrinth_Editor\Labyrinth_Editor\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.IO.Ports.dll
 C:\Users\zopa negra24\source\repos\Labyrinth_Editor\Labyrinth_Editor\obj\Debug\net8.0-windows\Labyrinth_Editor.csproj.AssemblyReference.cache
 C:\Users\zopa negra24\source\repos\Labyrinth_Editor\Labyrinth_Editor\obj\Debug\net8.0-windows\Labyrint.5A6C5064.Up2Date
+C:\Users\zopa negra24\source\repos\Labyrinth_Editor\Labyrinth_Editor\obj\Debug\net8.0-windows\Labyrinth_Editor.sourcelink.json

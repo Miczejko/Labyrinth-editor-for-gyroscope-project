@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Labyrinth_Editor")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59a76d009ff8ef958ea045a01d5fd11ff6184c83")]
 [assembly: System.Reflection.AssemblyProductAttribute("Labyrinth_Editor")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Labyrinth_Editor")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

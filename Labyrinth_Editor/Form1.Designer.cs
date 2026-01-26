@@ -35,6 +35,9 @@
             Baud_rate = new TextBox();
             label2 = new Label();
             label3 = new Label();
+            BorderButton = new Button();
+            StartButton = new Button();
+            FinishButton = new Button();
             SuspendLayout();
             // 
             // panel1
@@ -52,11 +55,12 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(48, 22);
+            label1.Location = new Point(12, 9);
             label1.Name = "label1";
             label1.Size = new Size(30, 15);
             label1.TabIndex = 1;
             label1.Text = "LOG";
+            label1.Click += label1_Click;
             // 
             // button1
             // 
@@ -102,11 +106,44 @@
             label3.TabIndex = 6;
             label3.Text = "Baud Rate";
             // 
+            // BorderButton
+            // 
+            BorderButton.Location = new Point(152, 42);
+            BorderButton.Name = "BorderButton";
+            BorderButton.Size = new Size(75, 23);
+            BorderButton.TabIndex = 7;
+            BorderButton.Text = "Border";
+            BorderButton.UseVisualStyleBackColor = true;
+            BorderButton.Click += BorderButton_Click;
+            // 
+            // StartButton
+            // 
+            StartButton.Location = new Point(233, 42);
+            StartButton.Name = "StartButton";
+            StartButton.Size = new Size(75, 23);
+            StartButton.TabIndex = 8;
+            StartButton.Text = "Start";
+            StartButton.UseVisualStyleBackColor = true;
+            StartButton.Click += StartButton_Click;
+            // 
+            // FinishButton
+            // 
+            FinishButton.Location = new Point(314, 42);
+            FinishButton.Name = "FinishButton";
+            FinishButton.Size = new Size(75, 23);
+            FinishButton.TabIndex = 9;
+            FinishButton.Text = "Finish";
+            FinishButton.UseVisualStyleBackColor = true;
+            FinishButton.Click += FinishButton_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(FinishButton);
+            Controls.Add(StartButton);
+            Controls.Add(BorderButton);
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(Baud_rate);
@@ -129,5 +166,8 @@
         private TextBox Baud_rate;
         private Label label2;
         private Label label3;
+        private Button BorderButton;
+        private Button StartButton;
+        private Button FinishButton;
     }
 }
